@@ -1,0 +1,1 @@
+{"device": "Tesla T4", "torch": "2.14.1+cu130", "torchvision": "0.29.1+cu130", "clip": "1.0", "Pillow": "11.3.0", "pandas": "2.2.3", "numpy": "2.4.6", "requests": "2.32.4", "pyarrow": "23.0.1"}

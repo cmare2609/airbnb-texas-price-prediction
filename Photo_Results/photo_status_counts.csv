@@ -1,0 +1,21 @@
+city,split,status,listings
+Austin,test,decode_failed,29
+Austin,test,http_404,20
+Austin,test,image_too_large,50
+Austin,test,ok,1383
+Austin,train,decode_failed,112
+Austin,train,http_404,64
+Austin,train,image_too_large,216
+Austin,train,ok,5171
+Austin,val,decode_failed,37
+Austin,val,http_404,13
+Austin,val,image_too_large,73
+Austin,val,ok,1353
+Dallas,external,decode_failed,208
+Dallas,external,http_404,121
+Dallas,external,image_too_large,199
+Dallas,external,ok,4938
+Fort Worth,external,decode_failed,62
+Fort Worth,external,http_404,56
+Fort Worth,external,image_too_large,57
+Fort Worth,external,ok,1545

@@ -1,0 +1,6 @@
+city,split,eligible,valid_photos,pending,duplicate_url_rows,duplicate_pixel_rows,cross_partition_url_rows,cross_partition_pixel_rows,failed_or_missing,photo_coverage_pct
+Austin,test,1482,1383,0,50,125,1,29,99,93.3198381
+Austin,train,5563,5171,0,258,595,1,90,392,92.9534424
+Austin,val,1476,1353,0,33,203,0,16,123,91.6666667
+Dallas,external,5466,4938,0,117,282,0,0,528,90.3402854
+Fort Worth,external,1720,1545,0,23,81,0,0,175,89.8255814

@@ -1,0 +1,1 @@
+{"roster_sha256": "03cc3893637a4bbdce43c7339048c969f187525b05d5e86be6d5cff76b90fcf4", "model": "ViT-B/32", "clip_commit": "a1d071733d7111c9c014f024669f959182114e33", "pipeline_version": 1, "snapshot": "September 2026", "image_preprocessing": "OpenAI CLIP transform after EXIF transpose and RGB; unit L2", "inference_precision": "float32"}
