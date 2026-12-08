@@ -31,7 +31,6 @@ We predict the nightly price of Airbnb listings from their characteristics (loca
 ├── 07_transfer_insights_eda.ipynb   Transfer to Dallas and Fort Worth, feature importance, error analysis and EDA figures
 ├── data/                            Cleaned data, Austin split and preprocessed matrices
 ├── photo_results/                   Photo pipeline outputs (coverage, manifest, duplicates, run settings)
-└── results/                         Result tables and figures produced by notebooks 05–07
 ```
 
 ## How to run
