@@ -38,7 +38,7 @@ We predict the nightly price of Airbnb listings from their characteristics (loca
 
 1. Open the notebooks in **Google Colab** (or Jupyter) and run them **in numerical order**. Each notebook reads the files saved by the previous ones.
 2. To skip the early steps, start from the files in `data/`: the cleaned city files, `austin_splits.csv`, `preprocessed_austin.npz` and `preprocessing_objects.joblib`.
-3. Notebook `06_photo` needs `photo_embeddings.parquet` (41 MB), which is too large for GitHub. Generate it with `03b_photo_embeddings` or download it from the link below.
+3. Notebook `06_photo` needs `photo_embeddings.parquet` (41 MB), which is too large for GitHub. Run `03b_photo_embeddings` to generate it.
 
 **Large file:** `photo_embeddings.parquet` is available here: [ADD GOOGLE DRIVE LINK]
 
